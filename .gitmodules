@@ -1,0 +1,4 @@
+[submodule "LibQueue"]
+	path = libq
+	url = https://github.com/kyordhel/submodule-libq.git
+	branch = v0.2

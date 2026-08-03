@@ -1,0 +1,13 @@
+# Ignore everything
+*
+# But these files
+!.gitignore
+!.gitmodules
+!.gitattributes
+!CMakeLists.txt
+!LICENSE
+!readme.MD
+# And these filetypes
+!*.cmake
+# Even if they are in subdirectories
+!**/
